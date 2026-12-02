@@ -1,9 +1,36 @@
 # Changelog
 
+---
+
+## [3.2.7] — 2 Desember 2026
+
+### Fitur Baru
+- **Template Checklist SPJ per daerah** — pilihan di Pengaturan → Data Pejabat Sekolah: *Nasional — Susunan SPJ BOS 2026*, *form ceklist verifikasi SPJ Dindikpora*, atau *Checklist Referensi Gabungan*. Lampiran A2 mengikuti template terpilih: judul form, kolom No/Uraian/Cek List/Keterangan (kosong untuk dicentang verifikator), catatan, dan tanda tangan verifikator bila ada. Dokumen SIPLAH tetap dilampirkan.
+- **Checkbox "Lampiran Checklist SPJ"** di halaman Bukti Transaksi — tentukan apakah halaman checklist ikut tercetak di setiap A2 (ketentuan lampiran tiap kabupaten/kota berbeda). Pilihan tersimpan di perangkat dan berlaku juga di halaman Cetak Kwitansi A2.
+- **Template checklist tambahan: Checklist Referensi Gabungan** — satu pilihan yang menggabungkan tiga dokumen referensi checklist SPJ (label dinas rangkap 4, lampiran SPJ BOS, kelengkapan LPJ BOS); butir kategori sama digabung dan ambang mengikuti sumber masing-masing (kolom Cek List/Keterangan, tanpa tanda tangan verifikator).
+- **Checklist nasional ditambah butir umum** dari ketiga referensi tersebut: bukti transfer CMS & daftar hadir honor GTT/PTT, fotokopi KTP tenaga, dokumentasi proses tukang (0%–50%–100%), surat konfirmasi kesanggupan serta materi/foto narasumber–pelatih, notulen, undangan/brosur & RAB diklat, tanda terima konsumsi dan foto makanan, foto barang yang diservis, SPK & CMS pada SPJ SIPLAH, foto majalah, serta bukti pengadaan barang/jasa bertingkat sebagai butir opsional. Ambang BOS 2026 (mis. BAST 10–50 jt) tidak diubah.
+- **Baris PPh 4(2) pada panel pajak A2** — pajak sewa tanah/bangunan (10%) yang dipungut di ARKAS kini tampil di A2 dan mengurangi Jumlah Bersih.
+- **Tiga jenis checklist baru** — Belanja Hadiah Lomba, Belanja Kursus Singkat/Pelatihan (termasuk pengiriman peserta), dan Biaya Transfer Keuangan/Administrasi Bank.
+- **Checklist nasional diperkaya** — butir Lampiran rangkap 3, bukti setoran PPh 22 untuk pembelian > Rp 2 jt, pakta integritas + kuitansi perjalanan dinas, SPTJ PA/PPTK/penyedia & surat pernyataan verifikasi PPK pada SPJ SIPLAH, KTP/NPWP/rekening & No. HP penyedia pada makan minum, dokumen harga pembanding pada modal 25–50 jt, dan lainnya.
+
+### Perbaikan
+- **Pemetaan checklist kini berdasar kode rekening resmi** — seluruh 280 kode belanja format BOS dipetakan eksplisit; fallback lama yang memasukkan semua kode jasa tenaga (5.1.02.02.01.*) ke "Jasa Tenaga Administrasi" dihapus. Registrasi/Keanggotaan (0066), Lembur (0071), Tagihan (0059–0065), Jasa Pelaksanaan Transaksi Keuangan (0042), Kursus/Pelatihan, Sewa Gedung/Tanah, Pakaian Dinas, Makan Minum, dan Bahan Cetak tidak lagi salah checklist.
+- **Pajak tampil di A2 dari "Cetak A2" per rekening / Cetak Semua A2** — sebelumnya PPN, PPh 21, PPh 23, PPh 4(2), dan Pajak Daerah selalu kosong pada jalur tersebut; kini dibaca dari baris Pungut Pajak ARKAS per grup rekening.
+- **Hitung ulang pajak PPh 4(2) untuk baris pajak bersaldo 0** — memakai 10% bila terkait sewa tanah/bangunan (sebelumnya selalu 2%).
+
+### Peningkatan
+- Kartu ringkasan BKU berlabel **"Pengeluaran {bulan}"** (sebelumnya "Belanja") sesuai isi kolom — total pengeluaran, bukan belanja riil.
+- Tombol **Cetak Bukti** di kartu Nota Group dihapus — dokumen Bukti Pengeluaran tetap dapat dicetak dari halaman Cetak Kwitansi A2.
+
+
+---
+
 ## [3.2.6] — 24 November 2026
 
 ### Perbaikan
 - **Draft RKAS tidak lagi tampak kosong setelah pindah tahun** — pindah tahun kembali ke versi Awal; sebelumnya versi terpilih dari tahun sebelumnya (mis. Pergeseran 5) tetap terbawa sehingga draft tahun tujuan (mis. 2027) tampak kosong padahal datanya ada
+
+---
 
 ## [3.2.5] — 24 November 2026
 
@@ -12,21 +39,29 @@
 - **Pembacaan database menunggu & mencoba ulang** bila aplikasi ARKAS sedang membuka database — halaman RKAS/BKU tidak lagi kosong saat keduanya terbuka bersamaan
 - **Log diagnostik loader** — registrasi handler proses utama dicatat ke file (loader-log.txt) di dua lokasi agar kegagalan muat bisa didiagnosis
 
+---
+
 ## [3.2.4] — 24 November 2026
 
 ### Perbaikan
 - **Cek update kini via feed publik tanpa kredensial** — updater tidak lagi gagal diam-diam karena konfigurasi lama; aplikasi beta/stabil sama-sama akan menerima rilis terbaru
+
+---
 
 ## [3.2.3] — 24 November 2026
 
 ### Perbaikan
 - **Kegagalan memuat RKAS kini tampil di layar** dengan pesan yang jelas + tombol Coba Lagi (tidak lagi senyap) — agar penyebab halaman kosong langsung terlihat
 
+---
+
 ## [3.2.2] — 24 November 2026
 
 ### Perbaikan
 - **Pembacaan database menunggu & mencoba ulang** bila aplikasi ARKAS sedang membuka database — halaman RKAS/BKU tidak lagi kosong saat keduanya terbuka bersamaan
 - Termasuk seluruh perbaikan & fitur 3.2.1 (PAGU ARKAS terdeteksi, kartu ringkasan tahun draft, SSH 2027, proteksi draft, saldo tunai akurat, duplikat nota multi-item, daftar barang lengkap)
+
+---
 
 ## [3.2.1] — 23 November 2026
 
@@ -42,6 +77,8 @@
 - **Peringatan duplikat no. bukti** — tidak lagi salah tandai nota multi-item (deteksi per nota/id_kas_nota, satu nota = satu penggunaan)
 - **Daftar barang form tambah item** — memuat seluruh item kode rekening (sebelumnya maksimal 200); pencarian aktif setelah 3 huruf
 
+---
+
 ## [3.2.0] — 23 November 2026
 
 ### Fitur Baru
@@ -55,6 +92,8 @@
 - **Saldo tunai Register Penutupan Kas & BKU** — dihitung dari kumulatif kas tunai resmi (bukan heuristik uraian), akurat di Register & kartu BKU
 - **Peringatan duplikat no. bukti** — tidak lagi salah tandai nota multi-item (deteksi per nota/id_kas_nota, satu nota = satu penggunaan)
 - **Daftar barang form tambah item** — memuat seluruh item kode rekening (sebelumnya maksimal 200); pencarian aktif setelah 3 huruf
+
+---
 
 ## [3.1.0] — 4 November 2026
 
@@ -87,6 +126,8 @@
 - **Blok Penutupan Buku** — tampil rapi di BKU bulanan dengan saldo Bank & Tunai berdasarkan matriks kanonik.
 - **Rekening 5.1.02.03** — kini terpetakan ke Pemeliharaan (sebelumnya salah ke Bahan Pakai Habis).
 - **Rekening 5.1.02.02.01.0027** — kini terpetakan ke Jasa Tenaga Administrasi (sebelumnya salah ke Honor Narasumber).
+
+---
 
 ## [3.0.9] — 31 Oktober 2026
 
