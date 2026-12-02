@@ -2,6 +2,16 @@
 
 ---
 
+## [3.2.9] — 3 Desember 2026
+
+### Peningkatan
+- **Sistem template checklist dihapus** — lampiran A2 selalu memakai checklist nasional (Susunan SPJ BOS, format daftar centang). Pilihan template di Pengaturan → Data Pejabat Sekolah dihapus.
+
+### Perbaikan
+- **Butir checklist kini kontekstual sesuai belanja** — "foto majalah yang diterima" hanya muncul untuk tagihan langganan majalah/surat kabar (bukan listrik/air/internet); "dokumentasi proses pengerjaan (0%–50%–100%)" hanya muncul untuk upah tukang (bukan honor kebersihan/keamanan/administrasi).
+
+---
+
 ## [3.2.8] — 2 Desember 2026
 
 ### Perbaikan
