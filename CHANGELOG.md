@@ -2,6 +2,17 @@
 
 ---
 
+## [3.2.8] — 2 Desember 2026
+
+### Perbaikan
+- **Tabel BKU tidak lagi "hilang separuh" setelah edit uraian + Enter** — batas render bertahap (120 baris) kini hanya di-reset saat ganti bulan/tahun, bukan setiap data diperbarui (edit, refetch, muat lagi). Berlaku juga untuk Buku Pembantu Tunai dan Bank.
+- **Urutan Bunga Bank, Pajak Bunga, dan biaya admin bank mengikuti urutan entri ARKAS** di akhir tanggal — sebelumnya baris tanpa no. bukti ini melayang ke atas tanggal. Tarik/Setor Tunai, Pergeseran, dan baris saldo tetap di awal tanggal; pajak tetap menempel induknya.
+- **Hasil pencarian/filter BKU tidak lagi tertukar dengan query sebelumnya** saat input berubah cepat — respons permintaan usang diabaikan.
+- **Tombol "Muat data lagi"** (view SEMUA, tahun dengan ≥ 5.000 baris) memakai offset yang benar sehingga tidak menambah baris ganda.
+
+
+---
+
 ## [3.2.7] — 2 Desember 2026
 
 ### Fitur Baru
