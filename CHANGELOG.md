@@ -2,6 +2,14 @@
 
 ---
 
+## [3.2.11] — 3 Desember 2026
+
+### Peningkatan
+- **BKU Umum, Buku Pembantu Bank, dan Buku Pembantu Tunai identik format cetak ARKAS** — baris saldo pembuka (Saldo Bank/Tunai Bulan bulan lalu) kini menampilkan nominalnya di kolom Penerimaan dan saldo berjalan bertahap per baris (mis. Desember: 58.800.570 → 58.835.990 → 58.836.410 → 58.835.990), bukan lagi 0/0 dengan saldo langsung penuh.
+- **Baris Jumlah & export Excel/PDF ikut format ARKAS** — Jumlah Penerimaan menghitung saldo pembuka; saldo akhir, penutupan buku, dan komposisi bank/tunai tidak berubah.
+
+---
+
 ## [3.2.10] — 3 Desember 2026
 
 ### Perbaikan
