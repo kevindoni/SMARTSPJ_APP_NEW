@@ -2,6 +2,13 @@
 
 ---
 
+## [3.2.12] — 3 Desember 2026
+
+### Perbaikan
+- **BKU tidak lagi berantakan setelah gabung transaksi** — kehadiran baris gabungan membuat urutan kembali ke urutan mentah (Tarik/Setor Tunai & Pergeseran melayang ke akhir tanggal) sehingga saldo berjalan sempat minus (baris merah). Kini urutan kanonik selalu dipakai: saldo pembuka di awal tanggal, transfer tanpa bukti berikutnya, baris ber-no. bukti urut nomor dengan pajak menempel induknya, sisanya mengikuti urutan entri ARKAS.
+
+---
+
 ## [3.2.11] — 3 Desember 2026
 
 ### Peningkatan
