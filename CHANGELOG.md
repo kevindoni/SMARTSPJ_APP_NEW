@@ -2,6 +2,15 @@
 
 ---
 
+## [3.2.10] — 3 Desember 2026
+
+### Perbaikan
+- **Setor Tunai & Pergeseran Uang ke Bank netral di BKU** — sebelumnya keduanya dihitung sebagai penerimaan sehingga saldo tergelembung (mis. setor 420 menaikkan saldo 840) dan saldo tunai salah Rp 0. Kini sesuai matriks arus kas ARKAS: "Pergeseran Uang ke Bank" (ref 13/33) adalah sisi keluar pasangan Setor Tunai — saldo akhir, saldo bank, dan saldo tunai akurat.
+- **Arus kas dashboard mengikuti matriks buku tunai ARKAS** — masuk = Tarik Tunai (3/23); keluar = belanja tunai (BPU, ref 4/24), Setor Tunai (5/25), biaya admin/ongkos/lain; "Pergeseran di/ke Bank" tidak lagi dihitung ganda; belanja non-tunai (BNU, ref 15/35) tidak dianggap keluaran tunai.
+- **Klasifikasi frontend-backend disinkronkan** (signed_amount & daftar PENERIMAAN/PENGELUARAN) — kartu ringkasan BKU, penutupan kas, badge status, dan grafik dashboard ikut akurat.
+
+---
+
 ## [3.2.9] — 3 Desember 2026
 
 ### Peningkatan
