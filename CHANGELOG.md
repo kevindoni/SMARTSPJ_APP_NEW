@@ -2,6 +2,15 @@
 
 ---
 
+## [3.2.13] — 4 Desember 2026
+
+### Perbaikan
+- **Saldo pembuka ganda tidak lagi dihitung dua kali** — sebagian database ARKAS berisi baris rollover 2× (contoh: "Saldo Bank Bulan November" muncul dua kali dengan nilai berbeda). Cetakan resmi ARKAS hanya memakai pasangan pertama; SmartSPJ kini sama — BKU Umum, Buku Pembantu Bank, dan Buku Pembantu Tunai identik dengan ARKAS.
+- **Rincian penutupan export Excel & PDF akurat** — "Saldo Bank / Saldo Kas Tunai" kini diambil dari saldo buku pembantu tunai (sama dengan penutupan versi layar) sehingga selalu berjumlah sama dengan saldo akhir; sebelumnya diambil dari statistik dashboard yang bisa melewatkan baris pengembalian/refund.
+- **Perbaikan crash laten export PDF BKU** pada blok lampiran SIPLAH (variabel tidak terdefinisi).
+
+---
+
 ## [3.2.12] — 3 Desember 2026
 
 ### Perbaikan
