@@ -2,6 +2,17 @@
 
 ---
 
+## [3.2.14] — 8 Desember 2026
+
+### Perbaikan
+- **Pembatalan dedup rollover v3.2.13 (PENTING)** — baris rollover ganda ternyata bukan duplikat, melainkan satu pasang PER SUMBER DANA. Sejak v3.2.13, sekolah dengan lebih dari satu sumber dana kehilangan saldo pembuka (contoh: November amblas ke −Rp 67 juta, puluhan baris saldo minus). Kini seluruh baris rollover dihitung lagi sesuai sumber dananya, persis seperti ARKAS.
+- **Penutupan buku ikut difilter sumber dana** — rincian "Saldo Bank / Saldo Kas Tunai" kini memakai pocket tunai sumber dana yang dipilih, sehingga tidak muncul Saldo Bank negatif saat BKU dibuka pada sumber dana non-BOS Reguler.
+- **Penerimaan BOS Reguler tidak lagi menyerap sumber dana lain** — kartu Penerimaan & Total Dana Tersedia di dashboard kini hanya menghitung penerimaan yang benar-benar terhubung ke anggaran BOS Reguler; penerimaan sumber "Lainnya"/SiLPA tidak lagi ikut (yang sebelumnya membuat selisih terhadap sisa anggaran).
+- **BA Rekon: baris SiLPA tidak dihitung dua kali** — saldo awal bulanan tidak lagi memasukkan baris penerimaan "silpa" (sudah dihitung di kolom penambahan). Contoh: saldo April 250.292 → 125.146, dan kontinuitas saldo antar-bulan kembali nyambung.
+- **Penanda sumber dana pada baris saldo pembuka** — di mode SEMUA DANA, baris rollover/Bunga yang sama dari lebih dari satu sumber dana kini menampilkan nama sumbernya agar tidak terlihat dobel.
+
+---
+
 ## [3.2.13] — 4 Desember 2026
 
 ### Perbaikan
