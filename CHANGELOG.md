@@ -2,6 +2,15 @@
 
 ---
 
+## [3.2.15] — 10 Desember 2026
+
+### Perbaikan
+- **Crash Realisasi Belanja (React error #300) saat pindah filter SEMUA DANA ↔ dana spesifik** — guard "Pilih Sumber Dana Spesifik" dipindah ke setelah seluruh hook sehingga urutan hook selalu konsisten; berpindah filter tidak lagi memicu "Terjadi Kesalahan".
+- **Rekonsiliasi Bank menerima nilai 0** — mengetik 0 pada saldo rekening koran (mis. Desember saat dana habis terbelanjakan) kini tersimpan dan tampil SESUAI, bukan dianggap "Belum input".
+- **Berita Acara Pemeriksaan Kas konsisten** — baris "Saldo menurut Buku Kas" memakai saldo buku menyeluruh (tunai + bank + panjar + pajak), bukan hanya buku tunai, sehingga Perbedaan nyambung dengan selisih kas fisik.
+
+---
+
 ## [3.2.14] — 8 Desember 2026
 
 ### Perbaikan
