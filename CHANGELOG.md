@@ -2,6 +2,15 @@
 
 ---
 
+## [3.2.18] — 14 Desember 2026
+
+### Perubahan
+- **Kanal pembayaran online difokuskan ke Tripay** — kanal DANA OpenAPI dan Midtrans Snap dihapus dari halaman lisensi dan server (tidak di-acc penyedia). Satu-satunya kanal pembayaran online kini **Tripay** (QRIS/VA/e-wallet/retail).
+- **Validasi NPSN dilonggarkan** menjadi 6–15 digit (sebelumnya 8–15) pada seluruh endpoint pembayaran — NPSN uji dan NPSN baru tetap dapat membeli.
+- iPaymu diperbaiki dari sisi server (buyerPhone wajib) namun kanalnya juga nonaktif; kode kanal non-Tripay dibersihkan dari aplikasi dan server.
+
+---
+
 ## [3.2.17] — 14 Desember 2026
 
 ### Perbaikan
