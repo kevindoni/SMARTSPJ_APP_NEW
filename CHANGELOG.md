@@ -2,6 +2,13 @@
 
 ---
 
+## [3.2.17] — 14 Desember 2026
+
+### Perbaikan
+- **Order pembayaran ganda kini selalu punya halaman bayar** — saat ada order pending sebelumnya, aplikasi menyimpan dan membuka URL terbaru dari server (sebelumnya "Gagal membuka halaman pembayaran" bila URL lama tidak tersimpan di perangkat). Berlaku untuk keempat kanal: Midtrans, iPaymu, Tripay, DANA. Sejalan dengan perbaikan server yang selalu menghasilkan URL pembayaran dan menghanguskan order pending lama otomatis.
+
+---
+
 ## [3.2.16] — 14 Desember 2026
 
 ### Perbaikan
