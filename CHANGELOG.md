@@ -2,6 +2,13 @@
 
 ---
 
+## [3.2.16] — 14 Desember 2026
+
+### Perbaikan
+- **Rekap Saldo BA Rekonsiliasi menampilkan "0", bukan strip (-), untuk saldo yang memang habis** — baris Desember, Triwulan 4, Semester 2, dan Jumlah 1 Tahun pada sekolah yang dananya terbelanjakan 100% kini terbaca "0" (saldo akhir), bukan terlihat kosong/belum ada angka. Berlaku di layar maupun hasil Cetak PDF tabel rekap; sel yang benar-benar tidak berdata tetap "-".
+
+---
+
 ## [3.2.15] — 10 Desember 2026
 
 ### Perbaikan
