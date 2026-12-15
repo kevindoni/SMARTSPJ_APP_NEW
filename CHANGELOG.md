@@ -1,5 +1,24 @@
 # Changelog
 
+## [3.2.19] — 15 Desember 2026
+
+### Fitur Baru
+- **Cetak BKU ARKAS (30 format laporan)** — halaman Penatausahaan baru: Buku Kas Umum, Buku Kas Pembantu Bank, Buku Pembantu Pajak, dan Buku Kas Pembantu Tunai (bulanan/tahunan, per sumber dana maupun Semua Sumber Dana), Rekapitulasi Realisasi (bulanan/tahapan/tahunan), Rekapitulasi Barang Habis Pakai & Barang Modal, Buku Pembantu Rincian Objek Belanja, SPTJM (bulanan/semester), dan Laporan Penggunaan Hibah Dana (semester/tahunan).
+- **Cetak semua buku sekaligus** — satu dokumen berurutan BKU Umum → Tunai → Bank → Pajak, satu buku per lembar; pratinjau ditampilkan per lembar sesuai ukuran kertas.
+- **Ukuran kertas F4 / ARKAS / A4** — dokumen mengikuti dimensi cetakan resmi ARKAS (font Arial Narrow 9,9pt, lebar kolom 6,50/6,85/7,95/5,77/46,58/8,30/9,74/8,30%, blok penutupan dan tanda tangan sesuai pengukuran PDF ARKAS).
+- **Simpan PDF & Cetak langsung dari jendela native** — dialog cetak tidak lagi bergantung iframe tersembunyi yang gagal di sebagian mesin sekolah; berlaku juga untuk Register Kas, Nota Group, Kertas Kerja, dan pratinjau PDF.
+
+### Perbaikan
+- **Nama sumber dana di dokumen** memakai nama lengkap dari database (mis. "BOSP Reguler Perubahan Revisi Ke 3"), bukan nama pendek filter.
+- **Baris BKU hasil gabungan** (merge/honor) tampil utuh per bukti pada dokumen BKU ARKAS.
+- **Baris nomor kolom abu-abu** ikut tercetak di PDF (print-color-adjust) dan tinggi header tabel dinaikkan.
+- **Pantau SIPLAH**: penyimpanan kredensial tidak lagi error (`toast` belum diimpor).
+- **Komite — Mutasi Kas**: submit tidak lagi crash karena variabel `jenis` yang tidak ada.
+
+### Peningkatan
+- **Halaman Bukti Transaksi** didesain ulang: tab underline, chip Lampiran Checklist ringkas, ringkasan Total Nota/Item/Nilai satu baris, dan daftar nota bergaya tabel dengan kolom Sumber, Tanggal, dan Nilai.
+
+---
 ---
 
 ## [3.2.18] — 14 Desember 2026
