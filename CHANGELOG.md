@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.21] — 31 Desember 2026
+
+### Peningkatan
+- **Data awal modul Revitalisasi kini kosong** — tidak ada lagi RAB/transaksi/data contoh bawaan saat aplikasi baru dipasang; siap dipilih Menu SK, diisi data asli sekolah, atau impor Excel.
+
+---
+
 ## [3.2.20] — 31 Desember 2026
 
 ### Fitur Baru
