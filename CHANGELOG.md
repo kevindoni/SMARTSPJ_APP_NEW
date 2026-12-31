@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.22] — 31 Desember 2026
+
+### Peningkatan
+- **Default modul Revitalisasi kini benar-benar bersih** — identitas sekolah, master upah & bahan, AHSP, dan nama P2SP dikosongkan (diisi otomatis dari ARKAS / input sekolah); fallback nama daerah di dokumen dihapus.
+
+---
+
 ## [3.2.21] — 31 Desember 2026
 
 ### Peningkatan
