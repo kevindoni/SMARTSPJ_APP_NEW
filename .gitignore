@@ -8,6 +8,9 @@ release/
 # Bytecode compiled files
 electron/**/*.jsc
 
+# Rust native build artifacts
+native-core/target/
+
 # Environment files
 .env
 .env.local
