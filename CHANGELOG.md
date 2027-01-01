@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.23] — 1 Januari 2027
+
+### Perbaikan
+- **Aplikasi langsung mengirim absen (usage ping) setelah pembaruan versi** — panel admin Sekolah Pengguna tidak lagi menunggu 20 jam untuk menampilkan versi terbaru.
+
+---
+
 ## [3.2.22] — 31 Desember 2026
 
 ### Peningkatan
